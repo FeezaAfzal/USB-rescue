@@ -400,7 +400,6 @@ export function StartRecoveryPage({
                 ref={folderInputRef}
                 type="file"
                 multiple
-                // @ts-expect-error webkitdirectory is supported in Chromium/Firefox/Safari for folder selection
                 webkitdirectory=""
                 className="hidden"
                 onChange={(e) => {
