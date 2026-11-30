@@ -1,0 +1,6 @@
+{
+  "name": "USB Rescue AI",
+  "description": "Local browser-based USB disk image inspection, binary signature carving, and non-destructive file recovery utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
